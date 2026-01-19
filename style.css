@@ -6,8 +6,8 @@
 
 body {
     background-color: #1A0B2E;
-     font-family: Arial, sans-serif;
-     height: 100vh;
+    font-family: Arial, sans-serif;
+    height: 100vh;
 }
 
 .navigation__section {
@@ -55,9 +55,10 @@ body {
     color: white;
     cursor: pointer;
 }
-.Nav_hr{
-     border: 1px solid #474747;
-     margin-top: 40px;
+
+.Nav_hr {
+    border: 1px solid #474747;
+    margin-top: 40px;
 }
 
 /*hero  section*/
@@ -105,7 +106,8 @@ body {
     top: 250px;
     left: 895px;
 }
-.hero__btn{
+
+.hero__btn {
     display: flex;
     gap: 30px;
     margin-top: 30px;
@@ -119,6 +121,7 @@ body {
     color: white;
     font-size: 15px;
 }
+
 .hero__btn2 {
     padding: 15px 30px;
     background: none;
@@ -131,48 +134,53 @@ body {
 
 /*podcast*/
 
-.Podcast__section{
+.Podcast__section {
     margin-top: 80px;
     padding-bottom: 120px;
 }
 
-.podcast__text{
+.podcast__text {
     text-align: center;
 }
-.podcast__text_h1{
+
+.podcast__text_h1 {
     font-size: 48px;
     color: white;
 }
-.podcast__text_p1{
+
+.podcast__text_p1 {
     padding-top: 10px;
-     color: rgb(199, 199, 199);
-     font-size: 20px;
+    color: rgb(199, 199, 199);
+    font-size: 20px;
 }
-.podcast__text_p2{
+
+.podcast__text_p2 {
     padding-top: 30px;
-     color: rgb(199, 199, 199);
-     font-size: 20px;
+    color: rgb(199, 199, 199);
+    font-size: 20px;
 }
-.podcast__hr{
+
+.podcast__hr {
     border: 1px solid rgb(61, 61, 61);
     margin-top: 50px;
     width: 80%;
     margin-left: 180px;
 }
 
-.podcast__review{
+.podcast__review {
     display: flex;
     justify-content: space-around;
     margin-top: 80px;
     max-width: 90%;
     margin-left: 90px;
 }
-.podcast__review h1{
+
+.podcast__review h1 {
     color: #00FF88;
     font-size: 48px;
 }
 
-.podcast__review p{
+.podcast__review p {
     color: rgb(199, 199, 199);
     font-size: 20px;
     padding-top: 15px;
@@ -181,94 +189,191 @@ body {
 
 /* grid section*/
 
-.Grid__section{
+.Grid__section {
     background-color: #230E3D;
 }
-.Grid__section h1{
+
+.Grid__section h1 {
     text-align: center;
     padding-top: 120px;
     color: white;
 }
 
-.grid__parent{
+.grid__parent {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
-    gap:20px;
+    gap: 20px;
     margin: auto;
     max-width: 1400px;
     padding-top: 120px;
+    padding-bottom: 120px;
 }
 
 
-.card1{
+.card1 {
     background-color: #351165;
-    grid-column: span 4; grid-row: span 2;
+    grid-column: span 4;
+    grid-row: span 2;
     border-radius: 30px;
     padding: 120px 50px;
 }
-.card1 h4{
+
+.card1 h4 {
     padding-top: 20px;
     color: white;
 }
-.card1 p{
-    color: rgb(199, 199, 199);
-    padding-top: 20px;
-}
-.card2{
-    background-color: #351165;
-    grid-column: span 8;
-    border-radius: 30px;
-    padding: 60px 50px;
-}
-.card2 h4{
-    padding-top: 20px;
-    color: white;
-}
-.card2 p{
-    color: rgb(199, 199, 199);
-    padding-top: 20px;
-}
-.card3{
-    background-color: #351165;
-    grid-column: span 8;
-    border-radius: 30px;
-    padding: 60px 50px;
-}
-.card3 h4{
-    padding-top: 20px;
-    color: white;
-}
-.card3 p{
-    color: rgb(199, 199, 199);
-    padding-top: 20px;
-}
-.card4{
-    background-color: #351165;
-    grid-column: span 8;
-    border-radius: 30px;
-    padding: 60px 50px;
-}
-.card4 h4{
-    padding-top: 20px;
-    color: white;
-}
-.card4 p{
+
+.card1 p {
     color: rgb(199, 199, 199);
     padding-top: 20px;
 }
 
-.card5{
+.card2 {
+    background-color: #351165;
+    grid-column: span 8;
+    border-radius: 30px;
+    padding: 60px 50px;
+}
+
+.card2 h4 {
+    padding-top: 20px;
+    color: white;
+}
+
+.card2 p {
+    color: rgb(199, 199, 199);
+    padding-top: 20px;
+}
+
+.card3 {
+    background-color: #351165;
+    grid-column: span 8;
+    border-radius: 30px;
+    padding: 60px 50px;
+}
+
+.card3 h4 {
+    padding-top: 20px;
+    color: white;
+}
+
+.card3 p {
+    color: rgb(199, 199, 199);
+    padding-top: 20px;
+}
+
+.card4 {
+    background-color: #351165;
+    grid-column: span 8;
+    border-radius: 30px;
+    padding: 60px 50px;
+}
+
+.card4 h4 {
+    padding-top: 20px;
+    color: white;
+}
+
+.card4 p {
+    color: rgb(199, 199, 199);
+    padding-top: 20px;
+}
+
+.card5 {
     background-color: #351165;
     grid-column: span 4;
     border-radius: 30px;
     padding: 70px 50px;
 }
-.card5 h4{
+
+.card5 h4 {
     padding-top: 20px;
     color: white;
 }
-.card5 p{
+
+.card5 p {
     color: rgb(199, 199, 199);
     padding-top: 20px;
 }
 
+
+/*featured*/
+.Featured__Section h1 {
+    text-align: center;
+    padding-top: 120px;
+    color: white;
+    font-size: 48px;
+}
+
+.Featured__main {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.Featured__main iframe {
+    border-radius: 20px 20px 0px 0px;
+    width: 100%;
+    height: 50%;
+}
+
+.Featured__card1 {
+    background-color: #250D44;
+    border-radius: 20px;
+    width: 400px;
+    height: 480px;
+}
+
+.Featured__main h4 {
+    padding-left: 20px;
+    color: white;
+    padding-top: 15px;
+    line-height: 25px;
+    font-size: 20px;
+}
+
+.Featured__main p {
+    color: rgb(199, 199, 199);
+    padding-left: 20px;
+    padding-top: 20px;
+    line-height: 25px;
+}
+
+.Featured__card2 {
+    background-color: #250D44;
+    border-radius: 20px;
+    width: 400px;
+    height: 480px;
+}
+
+.Featured__card3 {
+    background-color: #250D44;
+    border-radius: 20px;
+    width: 400px;
+    height: 480px;
+}
+.clock1{
+    display: flex;
+    align-items: center;
+}
+.clock2{
+    display: flex;
+}
+.clock3{
+    display: flex;
+    gap: 20px;
+}
+.clock1 img{
+    width: 20px;
+    height: 20px;
+}
+.clock2 img{
+    width: 20px;
+    height: 20px;
+}
+.clock3 img{
+    width: 20px;
+    height: 20px;
+}
