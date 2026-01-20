@@ -14,6 +14,10 @@ body {
     padding-top: 30px;
 }
 
+.hiden__icon {
+    display: none;
+}
+
 .section__main {
     display: flex;
     max-width: 90%;
@@ -24,7 +28,6 @@ body {
 .H1__logo {
     color: white;
     font-size: 40px;
-    font-weight: 80px;
 }
 
 .h1__gradient {
@@ -56,6 +59,11 @@ body {
     cursor: pointer;
 }
 
+.nav__btn:hover {
+    background-image: linear-gradient(to bottom right, #475e53, #e3f7ed);
+}
+
+
 .Nav_hr {
     border: 1px solid #474747;
     margin-top: 40px;
@@ -68,9 +76,7 @@ body {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    height: 100vh;
-    width: 100%;
-    margin-right: 0;
+    min-height: 100vh;
 }
 
 .Hero_main {
@@ -80,6 +86,17 @@ body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+}
+
+.Hero__new {
+    background-color: #00FF88;
+    color: black;
+    padding: 10px 20px;
+    position: absolute;
+    border: none;
+    border-radius: 20px;
+    top: 120px;
+    left: 52%;
 }
 
 .Hero_main h1 {
@@ -101,6 +118,20 @@ body {
     margin-top: 130px;
 }
 
+.Hero__image1 {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
 .Hero__image2 {
     position: absolute;
     top: 250px;
@@ -120,6 +151,11 @@ body {
     border: none;
     color: white;
     font-size: 15px;
+    cursor: pointer;
+}
+
+.hero__btn1:hover {
+    background-image: linear-gradient(to bottom right, #475e53, #e3f7ed);
 }
 
 .hero__btn2 {
@@ -129,6 +165,11 @@ body {
     color: #00FF88;
     border-radius: 30px;
     font-size: 15px;
+    cursor: pointer;
+}
+
+.hero__btn2:hover {
+    background-image: linear-gradient(to bottom right, #475e53, #e3f7ed);
 }
 
 
@@ -307,7 +348,7 @@ body {
 
 .Featured__main {
     display: flex;
-    max-width: 1400px;
+    max-width: 1450px;
     margin: 0 auto;
     justify-content: space-around;
     margin-top: 60px;
@@ -334,7 +375,7 @@ body {
     font-size: 20px;
 }
 
-.Featured__main p {
+.Featured__main__p {
     color: rgb(199, 199, 199);
     padding-left: 20px;
     padding-top: 20px;
@@ -354,26 +395,546 @@ body {
     width: 400px;
     height: 480px;
 }
-.clock1{
-    display: flex;
-    align-items: center;
-}
-.clock2{
+
+.clock1 {
     display: flex;
 }
-.clock3{
+
+.clock2 {
+    display: flex;
+}
+
+.clock3 {
     display: flex;
     gap: 20px;
 }
-.clock1 img{
+
+.clock1 img {
     width: 20px;
     height: 20px;
+    margin-top: 22px;
+    margin-left: 20px;
 }
-.clock2 img{
+
+.clock2 img {
     width: 20px;
     height: 20px;
+    margin-top: 22px;
+    margin-left: 20px;
 }
-.clock3 img{
+
+.clock3 img {
     width: 20px;
     height: 20px;
+    margin-top: 22px;
+    margin-left: 20px;
+}
+
+.clock1 p {
+    padding-left: 10px;
+    color: rgb(199, 199, 199);
+    padding-top: 22px;
+}
+
+.clock2 p {
+    padding-left: 10px;
+    color: rgb(199, 199, 199);
+    padding-top: 22px;
+}
+
+.clock3 p {
+    padding-left: 0px;
+    color: rgb(199, 199, 199);
+    padding-top: 22px;
+}
+
+/*meet host*/
+
+.Meet__host {
+    margin-top: 120px;
+
+}
+
+.Meet__host h1 {
+    text-align: center;
+    color: white;
+    font-size: 48px;
+}
+
+.Meet__main {
+    display: flex;
+    max-width: 1380px;
+    background-color: #351165;
+    margin: 0 auto;
+    border-radius: 30px;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.meet__img img {
+    padding: 50px;
+}
+
+.meet__text h3 {
+    padding-top: 60px;
+    color: white;
+}
+
+.meet__text p {
+    padding-top: 20px;
+    line-height: 25px;
+    color: rgb(199, 199, 199);
+}
+
+.meet__logo {
+    display: flex;
+    gap: 15px;
+    padding-top: 20px;
+}
+
+.meet__ciccle1 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #533C72;
+}
+
+.meet__ciccle1 img {
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.meet__ciccle2 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #533C72;
+}
+
+.meet__ciccle2 img {
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.meet__ciccle3 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #533C72;
+}
+
+.meet__ciccle3 img {
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.meet__ciccle4 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #533C72;
+}
+
+.meet__ciccle4 img {
+    padding-left: 8px;
+    padding-top: 8px;
+}
+
+/*fotter*/
+
+.footer__section {
+    background-image: url(./assets/footer-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-top: 120px;
+    min-height: 400px;
+}
+
+.footer__main h1 {
+    color: white;
+    font-size: 60px;
+    font-weight: 80px;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.last {
+    text-align: center;
+    color: rgb(199, 199, 199);
+    margin-top: 50px;
+}
+
+.footer__gradient {
+
+    background-image: linear-gradient(red, rgb(83, 83, 255));
+    color: transparent;
+    background-clip: text;
+}
+
+.footer__img p {
+    color: rgb(199, 199, 199);
+}
+
+.footer__img {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    margin-left: 630px;
+    margin-right: 550px;
+    margin-top: 25px;
+}
+
+.footer__img div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+/*media Queary*/
+
+@media screen and (max-width:576px) {
+
+    .hiden__icon:hover + .list__section {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        position: absolute;
+        top: 30px;
+        right: -20px;
+        background: rgba(211, 139, 139, 0.7);
+        padding: 10px;
+        width: 120px;
+        height: 180px;
+
+    }
+    .list__section li  {
+          list-style: none;
+    }
+
+    .list__section{
+        display: none;
+    }
+
+    .nav__btn {
+        display: none;
+    }
+
+    .hiden__icon {
+        display: block;
+        cursor: pointer;
+    }
+
+    .section__main {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+    }
+
+    .H1__logo {
+        justify-content: flex-start;
+    }
+
+
+    /*hero section*/
+    .Hero__section {
+        background-size: contain;
+        background-position: top center;
+        min-height: auto;
+        padding: 60px 20px;
+    }
+
+    .Hero__image1 {
+        width: 125px;
+        height: 125px;
+        margin-top: -20px;
+    }
+
+    .Hero_main h1 {
+        color: white;
+        font-size: 40px;
+        font-weight: 60px;
+        padding-top: 40px;
+    }
+
+    .Hero_main p {
+        color: rgb(199, 199, 199);
+        font-size: 15px;
+        padding-top: 10px;
+    }
+
+    .Hero__new {
+        background-color: #00FF88;
+        color: black;
+        padding: 6px 12px;
+        position: absolute;
+        border: none;
+        border-radius: 15px;
+        top: -20px;
+        left: 52%;
+    }
+
+    .Hero__image2 {
+        position: absolute;
+        top: 13px;
+        left: 245px;
+        width: 8%;
+        height: 20%;
+    }
+
+    .hero__btn {
+        display: flex;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .hero__btn1 {
+        padding: 10px 20px;
+        background-image: linear-gradient(to bottom right, red, yellow);
+        border-radius: 30px;
+        border: none;
+        color: white;
+        font-size: 12px;
+        cursor: pointer;
+    }
+
+    .hero__btn2 {
+        padding: 10px 20px;
+        background: none;
+        border: 1px solid rgb(108, 255, 108);
+        color: #00FF88;
+        border-radius: 30px;
+        font-size: 12px;
+        cursor: pointer;
+    }
+
+    .Podcast__section {
+        margin-top: 50px;
+        padding-bottom: 80px;
+    }
+
+    .podcast__text {
+        text-align: center;
+    }
+
+    .podcast__text_h1 {
+        font-size: 32px;
+        color: white;
+    }
+
+    .podcast__text_p1 {
+        padding-top: 10px;
+        color: rgb(199, 199, 199);
+        font-size: 14px;
+    }
+
+    .podcast__text_p2 {
+        padding-top: 20px;
+        color: rgb(199, 199, 199);
+        font-size: 14px;
+    }
+
+    .podcast__hr {
+        border: 1px solid rgb(61, 61, 61);
+        margin-top: 50px;
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .podcast__review {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        margin-left: 50px;
+    }
+
+    .podcast__review div {
+        width: 40%;
+    }
+
+
+    .podcast__review h1 {
+        color: #00FF88;
+        font-size: 48px;
+    }
+
+    .podcast__review p {
+        color: rgb(199, 199, 199);
+        font-size: 14px;
+        padding-top: 10px;
+    }
+
+    /* grid */
+
+    .grid__parent {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin: 0 auto;
+        padding-top: 30px;
+        padding-bottom: 40px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .grid__parent div {
+        grid-column: span 1;
+    }
+
+    .Featured__Section h1 {
+        text-align: center;
+        padding-top: 120px;
+        color: white;
+        font-size: 48px;
+    }
+
+    .Featured__main {
+        display: flex;
+        max-width: 1450px;
+        margin-left: 80px;
+        margin-top: 60px;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .Featured__main iframe {
+        border-radius: 20px 20px 0px 0px;
+        width: 100%;
+        height: 50%;
+    }
+
+    .Featured__card1 {
+        background-color: #250D44;
+        border-radius: 20px;
+        width: 400px;
+        height: 480px;
+    }
+
+    .Featured__main h4 {
+        padding-left: 20px;
+        color: white;
+        padding-top: 15px;
+        line-height: 25px;
+        font-size: 20px;
+    }
+
+    .Featured__main__p {
+        color: rgb(199, 199, 199);
+        padding-left: 20px;
+        padding-top: 20px;
+        line-height: 25px;
+    }
+
+    /*meet host*/
+
+    .Meet__host {
+        margin-top: 60px;
+    }
+
+    .Meet__host h1 {
+        text-align: center;
+        color: white;
+        font-size: 32px;
+    }
+
+    .Meet__main {
+        display: flex;
+        background-color: #351165;
+        margin-left: 20px;
+        margin-right: 20px;
+        border-radius: 30px;
+        margin-top: 50px;
+        gap: 50px;
+        flex-direction: column;
+    }
+
+    .meet__img img {
+        padding-left: 150px;
+        padding-top: 30px;
+        padding-bottom: 0;
+    }
+
+    .meet__text h3 {
+        padding-top: 0px;
+        color: white;
+        text-align: center;
+    }
+
+    .meet__text p {
+        padding-top: 20px;
+        line-height: 25px;
+        color: rgb(199, 199, 199);
+        text-align: center;
+    }
+
+    .meet__logo {
+        display: flex;
+        gap: 15px;
+        padding-top: 30px;
+        padding-bottom: 20px;
+        padding-left: 160px;
+    }
+
+    /*footer*/
+
+    .footer__section {
+        background-image: url(./assets/footer-bg.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        margin-top: 120px;
+        min-height: 200px;
+    }
+
+    .footer__main h1 {
+        color: white;
+        font-size: 32px;
+        text-align: center;
+        padding-top: 40px;
+    }
+
+    .last {
+        text-align: center;
+        color: rgb(199, 199, 199);
+        margin-top: 50px;
+    }
+
+    .footer__gradient {
+
+        background-image: linear-gradient(red, rgb(83, 83, 255));
+        color: transparent;
+        background-clip: text;
+    }
+
+    .footer__img p {
+        color: rgb(199, 199, 199);
+        font-size: 12px;
+    }
+
+    .footer__img img {
+        width: 15px;
+        height: 15px;
+    }
+
+    .footer__img {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        margin-left: 140px;
+        margin-right: 100px;
+        padding-top: 5px;
+        gap: 15px;
+    }
+
+    .footer__img div {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+
+
 }
