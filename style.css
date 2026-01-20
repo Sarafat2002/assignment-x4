@@ -44,6 +44,9 @@ body {
 
 }
 
+.list__section li {
+    list-style: none;
+}
 .list__section li a {
     color: white;
     text-decoration: none;
@@ -679,7 +682,7 @@ body {
     .Hero__image2 {
         position: absolute;
         top: 13px;
-        left: 245px;
+        left: 242px;
         width: 8%;
         height: 20%;
     }
